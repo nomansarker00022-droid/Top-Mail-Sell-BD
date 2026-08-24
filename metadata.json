@@ -1,0 +1,6 @@
+{
+  "name": "TopMail Sell BD",
+  "description": "A secure marketplace and directory for verified business email resources in Bangladesh, supporting custom domain publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
